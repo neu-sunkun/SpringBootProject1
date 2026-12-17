@@ -8,7 +8,7 @@ public class TestControll {
 
 	@GetMapping("/hello")
 	public String helloWorld() {
-		System.out.print("================1111===");
+		// AAAAAAAAA
 		return "Hello World!";
 	}
 }
