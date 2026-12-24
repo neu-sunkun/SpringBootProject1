@@ -12,3 +12,11 @@ public class TestControll {
 		return "Hello World!";
 	}
 }
+
+public String getCustomer(String id) {
+
+    String sql =
+        "SELECT * FROM customer WHERE id=" + id;
+
+    return sql;
+}
